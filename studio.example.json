@@ -1,0 +1,25 @@
+{
+ "owner": "Ευαγγελία",
+ "language": "el",
+ "page": "https://go.noscreens.gr",
+ "brands": {
+  "noscreens": {
+   "kind": "faceless",
+   "handles": {"tiktok": "@no_screens", "instagram": "_noscreens"},
+   "voice": {"id": "<ElevenLabs voice id>", "stability": 0.65, "similarity": 0.85, "style": 0, "speed": 0.9}
+  },
+  "avatar": {
+   "kind": "avatar",
+   "name": "<όνομα του avatar brand>",
+   "handles": {"tiktok": "<@...>", "instagram": "<...>"},
+   "avatar_tool": "<εργαλείο avatar>",
+   "voice": {"id": "<ElevenLabs voice id, αν χρειαστεί για διορθώσεις>", "stability": 0.65, "similarity": 0.85, "style": 0, "speed": 0.9}
+  }
+ },
+ "cta": {
+  "bio": {"text": "Link στο bio"},
+  "comment": {"text": "Γράψε ΟΘΟΝΗ", "sub": "και σου το στέλνω"}
+ },
+ "spelling": {},
+ "banned_words": ["μαγικό", "εγγυημένα", "σε δευτερόλεπτα"]
+}

@@ -1,0 +1,3 @@
+# Python 3.12. Installed by SETUP.md into tools/.venv
+numpy<3
+faster-whisper>=1.1

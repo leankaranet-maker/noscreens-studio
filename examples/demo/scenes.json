@@ -1,0 +1,18 @@
+{
+ "slug": "demo",
+ "brand": "noscreens",
+ "words": "voice.wav.words.json",
+ "audio": "voice.wav",
+ "versions": {"bio": {"text": "Link στο bio"}, "comment": {"text": "Γράψε ΟΘΟΝΗ", "sub": "και σου το στέλνω"}},
+ "scenes": [
+  {"kind": "statement", "sentences": [0, 0], "data": {"kicker": "ΚΑΘΕ ΒΡΑΔΥ", "big": "Ο ΙΔΙΟΣ", "big2": "ΚΑΒΓΑΣ"}, "cues": {"big": "ίδιος"}},
+  {"kind": "text", "sentences": [1, 2], "enter": "zoom", "titles": [{"white": "Δεν φταις εσύ.", "gold": "Φταίει η στιγμή που κλείνει.", "goldAt": "στιγμή"}]},
+  {"kind": "three", "sentences": [3, 3], "enter": "slide", "titles": [{"white": "Δοκίμασε", "gold": "τρία πράγματα."}],
+   "data": {"items": ["Προειδοποίηση 5' πριν", "Ένα ρολόι που βλέπει", "Κάτι να κάνει μετά"]},
+   "cues": {"i1": "προειδοποίηση", "i2": "ρολόι", "i3": "κάνει"}, "sfx": [["i1", "pop_1"], ["i2", "pop_2"], ["i3", "pop_3"]]},
+  {"kind": "dial", "sentences": [4, 4], "enter": "zoom", "data": {"value": 10, "max": 60, "unit": "λεπτά", "label": "τη μέρα, για 7 μέρες"}, "cues": {"fill": "λεπτά"}},
+  {"kind": "compare", "sentences": [5, 6], "enter": "slide", "data": {"before": "Πριν", "beforeLines": ["Φωνές και κλάματα"], "after": "Μετά", "afterLines": ["Κλείνει μόνο του"]},
+   "cues": {"before": "πριν", "after": "μετά"}},
+  {"kind": "cta", "sentences": [7, 8], "enter": "zoom", "cues": {"cta": "link"}}
+ ]
+}

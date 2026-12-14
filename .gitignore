@@ -1,0 +1,16 @@
+# her clips, voices, work files and renders stay on her computer
+input/*
+!input/README.md
+work/
+out/
+studio.json
+tools/.elevenlabs_key
+# installed by SETUP.md
+tools/.venv/
+tools/sfx-src/
+video/node_modules/
+video/public/sfx/
+__pycache__/
+*.whisper.json
+.DS_Store
+Thumbs.db
