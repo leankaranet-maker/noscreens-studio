@@ -8,8 +8,8 @@
 
 1. Ο Λέανδρος σε προσθέτει στο ιδιωτικό repo στο GitHub. Αποδέξου την πρόσκληση από το email σου.
 2. Στο Claude desktop app, καρτέλα **Code**, άνοιξε έναν άδειο φάκελο `C:\noscreens-studio`.
-3. Βάλε permission mode «Accept edits» και γράψε (με το link του repo που σου έστειλε):
-   > Clone <repo link> into this folder (the folder itself, not a subfolder), then read CLAUDE.md and SETUP.md and follow them. I've never used this before, so before each install tell me in one line what it is.
+3. Βάλε permission mode «Accept edits» και γράψε (όπως είναι):
+   > Clone https://github.com/leankaranet-maker/noscreens-studio into this folder (the folder itself, not a subfolder), then read CLAUDE.md and SETUP.md and follow them. I've never used this before, so before each install tell me in one line what it is.
 4. Αν ανοίξει παράθυρο του GitHub για σύνδεση, συνδέσου. Το Claude κάνει την εγκατάσταση και σου κάνει μερικές ερωτήσεις.
 
 ## Κάθε μέρα
